@@ -1,6 +1,6 @@
 ### Hi, I'm Yago 👋
 
-MSc Finance student at **Warwick Business School**, focused on **quantitative research and systematic trading**.
+MSc Finance student at **The University of Warwick**, focused on **quantitative research and systematic trading**.
 
 - 🎓 MSc Finance, Warwick Business School (2026–27). Before that, a dual degree in Business Administration and Business & Data Analytics at IE University (2021–26)
 - 📈 Interested in volatility, factor models, mean reversion and turning research into tradable signals
