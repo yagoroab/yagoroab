@@ -2,7 +2,7 @@
 
 MSc Finance student at **The University of Warwick**, focused on **quantitative research and systematic trading**.
 
-- 🎓 MSc Finance, Warwick Business School (2026–27). Before that, a dual degree in Business Administration and Business & Data Analytics at IE University (2021–26)
+- 🎓 MSc Finance, Warwick Business School (2026–27). Before that, a dual degree in Data Science & Economics at IE University (2021–26)
 - 📈 Interested in volatility, factor models, mean reversion and turning research into tradable signals
 - 💼 Previously a Data Analyst at Medvelle (second hire at a US healthcare-tech startup) and an M&A Associate at Abingdon Software Group
 - 🛠️ Python (pandas, NumPy, statsmodels, TensorFlow) · MATLAB · Stata
